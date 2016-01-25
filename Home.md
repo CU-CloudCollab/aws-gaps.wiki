@@ -1,4 +1,26 @@
 ## Purpose
 
+The ``aws-gaps`` repository is a collaborative effort to identify and document known gaps and challenges that may be encountered when using Amazon Web Services. Members of the Cornell community can share their approaches and solutions via [Issues](https://github.com/CU-CloudCollab/aws-gaps/issues).
+
+It is the intent of the *CIT Cloudification AWS Technical Pilot - Cloud Library Working Group* to foster technical collaboration and problem solving across the IT@Cornell community. The end product is to identify issues and how we went above solving them for the benefit of all.
+
+As the AWS landscape evolves rapidly, new approaches, solutions, and services may narrow and resolve gaps. 
+
+
 ## Use
 
+Gaps are recorded and categoried as [issues](https://github.com/CU-CloudCollab/aws-gaps/issues) on this repository.
+
+* When you encounter a "gap", review the issue list to see if someone else has already encountered the issue. Be sure to check for Closed issues.
+* Create an issue with a simple title describing the gap.
+* Label issues with the relevant AWS service name, ex. ``RDS``, ``IAM``, ``ELB``, ``EC2``, etc.
+* Add comments with more details, possible solutions, and community resources.
+* Use common practices to "upvote" issues, ex. +1/-1 comments.
+* If you are working on a solution, grab the issue and assign it to yourself.
+* If you are sharing code, always use a separate repository. Choose whatever language is appropriate.
+* To prevent solutions from being buried, document closed gaps on the Wiki.
+
+
+## Closed Gaps
+
+* Highly Available NAT - AWS launched the "NAT Gateway" (VPC) in December 2015. 
