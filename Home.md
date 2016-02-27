@@ -29,3 +29,7 @@ AWS launched the "NAT Gateway" (VPC) in December 2015.
 ### DynamoDB Backups
 
 There is a solution available at https://github.com/CU-CloudCollab/aws-examples/tree/master/lambda/dynamodb-backup.  The read me file goes into detail on how to install the lambda function.  There is also a blog [post](http://blogs.cornell.edu/cloudification/2016/01/26/backing-up-dynamodb/) that outlines how the backup process works. Included in the repository is an example script for restoring a table, this can be used to restore the data to a separate table name.
+
+### Using the API to Start/Stop instances
+
+In the example library you will find a ruby script that does this: https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/ec2/ec2_start_stop.rb.
