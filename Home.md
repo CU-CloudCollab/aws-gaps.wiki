@@ -33,3 +33,7 @@ There is a solution available at https://github.com/CU-CloudCollab/aws-examples/
 ### Using the API to Start/Stop instances
 
 In the example library you will find a ruby script that does this: https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/ec2/ec2_start_stop.rb.
+
+### Auto Patching
+
+Keeping ec2 machines patched and up to date can be a real pain but is necessary to running a secure environment.  There are various strategies to automatically patch machines one such example can be found here: https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/ec2/auto_patch.rb.  For a more detailed look at this approach check out our blog [post](http://blogs.cornell.edu/cloudification/2016/03/18/automatic-os-patching/).
