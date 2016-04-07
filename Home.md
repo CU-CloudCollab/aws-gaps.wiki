@@ -23,6 +23,10 @@ Gaps are recorded and categoried as [issues](https://github.com/CU-CloudCollab/a
 
 ## Closed Gaps
 
+### Automate Growing RootEBS Volume of EC2 Instance
+
+Functional Ruby code to do this for linux EC@ instances is available at https://github.com/CU-CloudCollab/ebs-expand-root-vol. Testing and development of the solution was performed mainly using the Amazon linux AMI, but limited testing suggests that the solution works for other linux AMIs (RedHat, Centos, Ubunutu).
+
 ### Highly Available NAT
 AWS launched the "NAT Gateway" (VPC) in December 2015. 
 
