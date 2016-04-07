@@ -41,3 +41,11 @@ In the example library you will find a ruby script that does this: https://githu
 ### Auto Patching
 
 Keeping ec2 machines patched and up to date can be a real pain but is necessary to running a secure environment.  There are various strategies to automatically patch machines one such example can be found here: https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/ec2/auto_patch.rb.  For a more detailed look at this approach check out our blog [post](http://blogs.cornell.edu/cloudification/2016/03/18/automatic-os-patching/).
+
+### Update DNS for variable IP upon boot
+
+Problem: Often non-production instances will be stopped and started each night. If these instances are not attached to an EIP and not behind an ELB but do receive public IP, the public IP will change upon boot orphaning any DNS records.
+
+Solution: Detailed in [CU-CloudCollab/lambda-cnamer](https://github.com/CU-CloudCollab/lambda-cnamer)
+
+In brief: CloudWatch Event Rule triggers a NodeJS Lambda Function when any EC2 instance enters the 'Running' state. The Lambda function executes with an IAM Role that gives it access to describe EC2 instance to fetch the public DNS, read/update a DynamoDB Table to get the CNAME for instance, and then finally upserts a R53 CNAME for the matching hosted zone.
