@@ -22,7 +22,7 @@ Gaps are recorded and categoried as [issues](https://github.com/CU-CloudCollab/a
 
 
 ## Closed Gaps
-
+ 
 ### Automate Growing RootEBS Volume of EC2 Instance
 
 Functional Ruby code to do this for linux EC@ instances is available at https://github.com/CU-CloudCollab/ebs-expand-root-vol. Testing and development of the solution was performed mainly using the Amazon linux AMI, but limited testing suggests that the solution works for other linux AMIs (RedHat, Centos, Ubunutu).
@@ -49,3 +49,9 @@ Problem: Often non-production instances will be stopped and started each night. 
 Solution: Detailed in [CU-CloudCollab/lambda-cnamer](https://github.com/CU-CloudCollab/lambda-cnamer)
 
 In brief: CloudWatch Event Rule triggers a NodeJS Lambda Function when any EC2 instance enters the 'Running' state. The Lambda function executes with an IAM Role that gives it access to describe EC2 instance to fetch the public DNS, read/update a DynamoDB Table to get the CNAME for instance, and then finally upserts a R53 CNAME for the matching hosted zone.
+
+### Update AMI for Auto Scaling Group
+
+Problem: Launch configurations cannot be updated with a new AMI.  Instead, a new launch configuration must be created for the new AMI which can then associated with an auto scaling group.  A helpful option is available in the web interface to "Copy" launch configurations, however this is not available in the API and, as such, cannot be incorporated into deployment scripts.
+
+Solution: Ruby CLI script to copy the launch configuration for a given auto scaling group and update with a specified AMI is available here: https://github.com/CU-CloudCollab/asg-ami-update 
