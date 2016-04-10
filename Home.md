@@ -55,3 +55,9 @@ In brief: CloudWatch Event Rule triggers a NodeJS Lambda Function when any EC2 i
 Problem: Launch configurations cannot be updated with a new AMI.  Instead, a new launch configuration must be created for the new AMI which can then associated with an auto scaling group.  A helpful option is available in the web interface to "Copy" launch configurations, however this is not available in the API and, as such, cannot be incorporated into deployment scripts.
 
 Solution: Ruby CLI script to copy the launch configuration for a given auto scaling group and update with a specified AMI is available here: https://github.com/CU-CloudCollab/asg-ami-update 
+
+### Set edge NACLs in all regions
+
+Per best practices (http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_ACLs.html) the edge NACLs for a VPC should be limited. It is important to but this in place for all regions. Below is a basic setup would works for CU.
+
+The solution can be found [here](https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/vpc/nacls.rb)
