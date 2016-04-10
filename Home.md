@@ -60,4 +60,13 @@ Solution: Ruby CLI script to copy the launch configuration for a given auto scal
 
 Per best practices (http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_ACLs.html) the edge NACLs for a VPC should be limited. It is important to but this in place for all regions. Below is a basic setup would works for CU.
 
+    100 ALL Traffic ALL ALL 10.0.0.0/8 ALLOW
+    200 ALL Traffic ALL ALL 128.84.0.0/16 ALLOW
+    300 ALL Traffic ALL ALL 128.253.0.0/16 ALLOW
+    400 ALL Traffic ALL ALL 132.236.0.0/16 ALLOW
+    500 HTTP(80) TCP(6) 80 0.0.0.0/0 ALLOW
+    600 HTTPS(443) TCP(6) 443 0.0.0.0/0 ALLOW
+    700 Custom TCP Rule TCP (6) 1024-655350.0.0.0/0 ALLOW
+    *ALL Traffic ALL ALL 0.0.0.0/0 DENY
+
 The solution can be found [here](https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/vpc/nacls.rb)
