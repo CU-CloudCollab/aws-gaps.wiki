@@ -70,3 +70,9 @@ Per best practices (http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_AC
     *ALL Traffic ALL ALL 0.0.0.0/0 DENY
 
 The solution can be found [here](https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/vpc/nacls.rb)
+
+### Find latest EBS snapshot and Restore EBS snapshot
+
+Problem: No automated way to find the latest EBS snapshot(by date) and restore to the volume.
+
+Solution: Ruby script the combines both gaps is available here: https://github.com/CU-CloudCollab/ebs-restore 
