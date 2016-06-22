@@ -76,3 +76,9 @@ The solution can be found [here](https://github.com/CU-CloudCollab/aws-examples/
 Problem: No automated way to find the latest EBS snapshot(by date) and restore to the volume.
 
 Solution: Ruby script the combines both gaps is available here: https://github.com/CU-CloudCollab/ebs-restore 
+
+### Enable AWS ConfigService in all regions
+
+It's best practice to log resource changes in every AWS region. The following Ruby script will enable that by creating a global S3 bucket and an SNS topic in each region that will have configuration changes delivered to them.
+
+The solution is [here](https://github.com/CU-CloudCollab/aws-configservice-setup).
