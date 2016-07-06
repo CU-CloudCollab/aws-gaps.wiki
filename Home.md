@@ -88,3 +88,9 @@ The solution is [here](https://github.com/CU-CloudCollab/aws-configservice-setup
 The [aws-manage-lifecycles](https://github.com/CU-CloudCollab/aws-manage-lifecycles) repo contains Node.js functionality to manage lifecycles of AWS EC2 instances using policies specified in tags. Supplemental scripts create and upload the code into AWS Lambda and schedule it to run hourly.
 
 The idea is to create one Lambda function in your AWS account that runs at 5 minutes after each hour and scans instances tagged with a lifecycle-policy. When it finds such instances it takes action to implement the policy. E.g., starting instances to fulfill a daily (or weekday) on/off cycle.
+
+### Automatic tagging
+
+Issue: https://github.com/CU-CloudCollab/aws-gaps/issues/6
+
+The [aws-autotag](https://github.com/CU-CloudCollab/aws-autotag) repo contains a CloudFormation template to create example Lambda function to tag EC2 resources.
