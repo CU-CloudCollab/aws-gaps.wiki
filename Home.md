@@ -94,3 +94,7 @@ The idea is to create one Lambda function in your AWS account that runs at 5 min
 Issue: https://github.com/CU-CloudCollab/aws-gaps/issues/6
 
 The [aws-autotag](https://github.com/CU-CloudCollab/aws-autotag) repo contains a CloudFormation template to create example Lambda function to tag EC2 resources.
+
+### IAM Key Rotation
+
+It is best practice to rotate your IAM credentials every 90 days.  A simple way to do this is to go through your AWS profiles and create a new key pair, test that key pair and then write it out to the default AWS credentials file.  There is an example script here: https://github.com/CU-CloudCollab/aws-examples/blob/master/aws-ruby-sdk/iam/rotate-keys.rb.
